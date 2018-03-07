@@ -47,3 +47,6 @@ Implementation modules:
 `precommit.py` is run by the [Git hooks] if installed, and merges the new
 version of any map saved in the index (`git add`ed) with the old version stored
 in Git when run.
+
+[Map Merger]: https://tgstation13.org/wiki/Map_Merger
+[Git hooks]: https://github.com/tgstation/tgstation/blob/master/tools/hooks/README.md

@@ -21,7 +21,7 @@ also I will laugh at you
     #At this point git will stop and complain about conflicts in a binary file (your dmi)
 ### Resolving conflicts
     #first reset the file to match the latest on tgstation's master branch
-    git reset --hard upstream/master -- path/to/conflicted/file.dmi
+    git checkout upstream/master -- path/to/conflicted/file.dmi
     ... repeat for each conflicted file
 copy your changed icon back into the conflicted dmi's from your safe space using DreamMaker
 

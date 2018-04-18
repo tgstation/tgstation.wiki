@@ -16,7 +16,7 @@ YOU MUST DO THE ABOVE STEP OR YOU WILL LOSE YOUR ICON/ICON STATES
 
 also I will laugh at you
 
-Close dreammaker (completely quit it)
+Close dreammaker (completely quit it) (Seriously, do it, it tends to cache stuff and not see git changing files)
 ### Fetch upstream and merge
     git fetch upstream
     git merge upstream/master

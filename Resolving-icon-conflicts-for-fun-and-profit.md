@@ -6,6 +6,8 @@ Assumings the following layout of your git repository
 
 **upstream** : points to the tgstation repository itself
 
+if you don't understand this, read this entire book through https://git-scm.com/book/en/v2 git is a powertool and if you don't train yourself you will lose figurative fingers (and real code and hours of work)
+
 ### checkout your branch for the feature
     git checkout {yourbranch}
 Side note, if one of you actually tries to checkout a branch named `{yourbranch}` I'll cry, substitute your actual branch name in here

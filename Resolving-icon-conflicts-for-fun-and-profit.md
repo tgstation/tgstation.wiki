@@ -10,7 +10,7 @@ if you don't understand this, read this entire book through https://git-scm.com/
 
 git is a powertool and if you don't train yourself you will lose figurative fingers (and real code and hours of work)
 
-that said, if you get stuck, come find us on the irc
+that said, if you get stuck, come find us on the irc, I'll do my best to help you, assuming you can follow simple instructions
 
 ### checkout your branch for the feature
     git checkout {yourbranch}

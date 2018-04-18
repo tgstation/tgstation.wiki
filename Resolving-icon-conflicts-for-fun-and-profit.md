@@ -15,6 +15,8 @@ Use dreammaker to copy your changed conflicting icon/iconstates out of the proje
 YOU MUST DO THE ABOVE STEP OR YOU WILL LOSE YOUR ICON/ICON STATES
 
 also I will laugh at you
+
+Close dreammaker (completely quit it)
 ### Fetch upstream and merge
     git fetch upstream
     git merge upstream/master

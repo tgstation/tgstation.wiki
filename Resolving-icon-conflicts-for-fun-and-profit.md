@@ -27,7 +27,7 @@ Close dreammaker (completely quit it) (Seriously, do it, it tends to cache stuff
 Also if you have the daemon running (DreamDaemon) close that, it might get in the way
 
 ## Note
-Follow every step in this guide, do not skip **any**, if you get any output you do not understand contact the irc, do not blindly continue like some kind of mental elephant
+**Follow every step in this guide, do not skip any, if you get any output you do not understand contact the irc, do not blindly continue like some kind of mental elephant**
 ### Fetch upstream and merge
     git fetch upstream
     git merge upstream/master

@@ -15,6 +15,8 @@ that said, if you get stuck, come find us on the irc, I'll do my best to help yo
 ### checkout your branch for the feature
     git checkout {yourbranch}
 Side note, if one of you actually tries to checkout a branch named `{yourbranch}` I'll cry, substitute your actual branch name in here
+### make sure you have the latest copy of your branch (in case you worked on it at work (implying you're employed lol) or something)
+    git pull
 ### Copy your icon states to safety
 Use dreammaker to copy your changed conflicting icon/iconstates out of the project folder to somewhere safe
 

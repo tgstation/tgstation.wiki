@@ -6,7 +6,7 @@
 | /obj/machinery            | Machines in the world, such as computers, pipes, and airlocks.                      |
 | /mob/living/carbon/human  | Humans, Plasmamen, Lizards... Any humanoid (non-Xeno) mob.                          |
 | /mob/living/simple_animal | Simple, (mostly) AI controlled critters. Pets, bots, and drones are included here.  |
-| /turf/simulated           | Any floor or wall with atmospherics simulation. What makes up the station.          |
+| /turf                     | Any floor or wall. What makes up the station.                                       |
 
 ## Important Helpers
 | Proc Name/Signature                                                         | Used to...                                                                                                                                                                                               |

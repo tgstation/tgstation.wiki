@@ -29,7 +29,7 @@ Close dreammaker (completely quit it) (Seriously, do it, it tends to cache stuff
 Also if you have the daemon running (DreamDaemon) close that, it might get in the way
 
 ## Note
-**Follow every step in this guide, do not skip any, if you get any output you do not understand contact the irc, do not blindly continue! You wouldn't put the legs on an ikea table upside down and then keep going like nothing is wrong would you?**
+**Follow every step in this guide, do not skip any, if you get any output you do not understand or that mentions errors contact the irc or ask for help in the code discord channel, do not blindly continue! You wouldn't put the legs on an ikea table upside down and then keep going like nothing is wrong would you?**
 ### Fetch upstream and merge
     git fetch upstream
     git merge upstream/master

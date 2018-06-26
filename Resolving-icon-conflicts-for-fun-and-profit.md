@@ -40,6 +40,8 @@ Also if you have the daemon running (DreamDaemon) close that, it might get in th
     ... repeat for each conflicted file
 copy your changed icon back into the conflicted dmi's from your safe space using DreamMaker
 
+If you're on windows, note that your file path seperator is `\` not `/` so just substitute it in as necessary 
+
 Save and close DreamBreaker
 
 seriously do this before using git again or you will suffer a great pain

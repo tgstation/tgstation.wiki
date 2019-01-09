@@ -1,0 +1,1 @@
+Mostly, we, define us as a third person subjective pronoun; however, I define it as interstellar telecommunications. US: ohh you id?? we too!

@@ -2,8 +2,8 @@ For the old guide, see [[Manually resolving icon conflicts]].
 
 ## First-time setup
 
-1. Install Python 3.6 or newer, choosing the "Add to PATH" option.
-2. Run tools/hooks/install.bat (details in the Git hooks documentation).
+1. Install [Python 3.6](https://www.python.org/downloads/) or newer, choosing the "Add to PATH" option.
+2. Run `tools/hooks/install.bat` (details in the [Git hooks] documentation).
 
 Once complete, the icon merger script will **automatically** run every time you `git merge`.
 

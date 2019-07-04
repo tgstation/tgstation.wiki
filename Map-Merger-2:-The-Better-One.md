@@ -20,7 +20,7 @@ Implementation information is available alongside [the code].
 For up-to-date installation and detailed troubleshooting instructions, visit
 the [Map Merger] wiki article. A summary follows.
 
-1. Install [Python 3.6](https://www.python.org/downloads/) (not 3.7), choosing the "Add to PATH" option.
+1. Install [Python 3.6](https://www.python.org/downloads/) or newer, choosing the "Add to PATH" option.
 2. Run `tools/hooks/install.bat` (details in the [Git hooks] documentation).
 
 Once complete, the map merger will **automatically** run every time you commit with Git, no manual steps needed.

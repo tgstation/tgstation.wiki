@@ -5,4 +5,4 @@
 * [[Mapping]]
   * [[Map Merger|Map Merger 2: The Better One]]
 * [[Spriting]]
-  * [[Resolving icon conflicts for fun and profit]]
+  * [[Resolving icon conflicts]]

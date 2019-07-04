@@ -12,3 +12,5 @@ The icon merger script may not be compatible with some Git GUI tools. TortoiseGi
 ## Use
 
 Simply perform a Git merge (`git merge` or compatible GUIs) and the icon merger will run. It will show progress output, which will indicate if it was successful or if further action is needed.
+
+For questions or troubleshooting, visit our coderbus.

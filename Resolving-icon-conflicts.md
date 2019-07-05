@@ -9,6 +9,8 @@ Once complete, the icon merger script will **automatically** run every time you 
 
 The icon merger script may not be compatible with some Git GUI tools. TortoiseGit is known *compatible*, GitHub Desktop is known *incompatible*.
 
+[Git hooks]: https://github.com/tgstation/tgstation/blob/master/tools/hooks/README.md
+
 ## Use
 
 Simply perform a Git merge (`git merge` or compatible GUIs) and the icon merger will run. It will show progress output, which will indicate if it was successful or if further action is needed.

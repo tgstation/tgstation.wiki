@@ -6,3 +6,4 @@
   * [[Map Merger|Map Merger 2: The Better One]]
 * [[Spriting]]
   * [[Resolving icon conflicts]]
+* [[Issue Managers]]

@@ -6,8 +6,5 @@ Things you **CAN** do:
 * Label issues appropriately
 * Close issues when appropriate
 
-Things you **MAYBE** can do in certain situations:
-* Label PRs appropriately when the git bot is down
-
 Things you **CAN'T** do:
 * [Close PRs](https://imgur.com/w2RqpX8.png): Only maintainers are allowed to close PRs. Do not hit that button.

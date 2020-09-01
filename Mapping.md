@@ -201,7 +201,7 @@ Multiple accesses to doors are handled by adding a semicolon (with no spaces) be
 
 There's an important difference between the two that you need to pay attention to - req\_access\_txt requires **ALL LISTED ACCESSES** to open the door, while req\_one\_access\_txt lets anyone with **ONE OF THE LISTED ACCESSES** open the door. For example - say you want your Brig to be openable by the Detective and Security Officers, we would put "63;4" in **req\_one\_access\_txt**, because we want the Detective **AND** Security to have access. If we used req\_access\_txt, you would need **BOTH** accesses to open the door, meaning neither the Detective or Security could open it.
 
-You can view all of the access values in the code/game/jobs/access.dm file. (Most should be self explanatory or have a label, but if you really aren't sure, you can take a look at Boxstation's map file and check the value on the door you're looking for).
+**You can view all of the access values in the code/modules/jobs/access.dm file.** (Most should be self explanatory or have a label, but if you really aren't sure, you can take a look at Boxstation's map file and check the value on the door you're looking for).
 
 ### Airless Floors
 

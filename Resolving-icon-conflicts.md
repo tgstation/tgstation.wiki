@@ -7,7 +7,7 @@ For the old guide, see [[Manually resolving icon conflicts]].
 
 Once complete, the icon merger script will **automatically** run every time you `git merge`.
 
-The icon merger script may not be compatible with some Git GUI tools. TortoiseGit is known *compatible*, GitHub Desktop is known *incompatible*.
+The icon merger script may not be compatible with some Git GUI tools. TortoiseGit and GitHub Desktop are known *compatible*; please report issues encountered while using these.
 
 [Git hooks]: https://github.com/tgstation/tgstation/blob/master/tools/hooks/README.md
 

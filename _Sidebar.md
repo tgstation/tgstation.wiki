@@ -5,6 +5,6 @@
   * [[Unit Testing]]
 * [Mapping](https://tgstation13.org/wiki/Guide_to_mapping)
   * [Map Merger](https://tgstation13.org/wiki/Map_Merger)
-* [[Spriting]]
+* [Spriting](https://tgstation13.org/wiki/Guide_to_spriting)
   * [[Resolving icon conflicts]]
 * [[Issue Managers]]

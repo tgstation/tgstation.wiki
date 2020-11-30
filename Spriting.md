@@ -1,1 +1,0 @@
-Looking for sprites, or want to submit your unused SS13 sprites? Check out [our unused sprite repo!](https://github.com/tgstation/SS13-sprites/pulls)

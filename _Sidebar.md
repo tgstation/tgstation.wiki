@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Coding]]
+* [[Coding|Home#Coding]]
   * [Changelogs](https://tgstation13.org/wiki/Guide_to_Changelogs)
   * [[Common Variables and Functions]]
   * [[Unit Testing]]
